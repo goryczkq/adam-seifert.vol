@@ -1,0 +1,16 @@
+{
+    "timestamp": "2025-11-26T12:52:53.275519",
+    "project_folder": "c:\\TEST\\python",
+    "project_folder_hash": "e75804165c2de659554a24f8bc4efa6bf19cb7817e05c045e8b347655aff31bd",
+    "python_executable": "C:\\TEST\\python\\venv\\Scripts\\python.exe",
+    "python_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "public_ip": "195.39.44.178",
+    "local_ip": "172.16.2.82",
+    "unique_token": "4063cb028164cae1b4022abcea95c32bd1343727833ac74242760f2a36b7c1d6",
+    "system_info": {
+        "os": "Windows",
+        "os_version": "10.0.26100",
+        "machine": "AMD64",
+        "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel"
+    }
+}
